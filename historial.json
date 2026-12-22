@@ -8,5 +8,10 @@
         "palabra": "python",
         "linea": 1,
         "archivo": "notas.txt"
+    },
+    {
+        "palabra": "vector",
+        "linea": 3,
+        "archivo": "notas.txt"
     }
 ]
