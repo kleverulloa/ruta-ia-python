@@ -1,0 +1,6 @@
+
+=== Búsqueda: 'vector' ===
+Línea 3: Miercoles: Algebra lineal visual para entender vectores.
+
+=== Búsqueda: 'python' ===
+Línea 1: Lunes: Repaso de Python y variables en Visual Studio Code.
