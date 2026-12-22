@@ -1,0 +1,4 @@
+Lunes: Repaso de Python y variables en Visual Studio Code.
+Martes: Listas, bucles for y diccionarios de precios.
+Miercoles: Algebra lineal visual para entender vectores.
+Jueves: Lectura de archivos y funciones para buscar texto.
