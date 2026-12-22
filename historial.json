@@ -13,5 +13,17 @@
         "palabra": "vector",
         "linea": 3,
         "archivo": "notas.txt"
+    },
+    {
+        "palabra": "vector",
+        "linea": 3,
+        "archivo": "notas.txt",
+        "fecha": "2026-12-22 11:57:20"
+    },
+    {
+        "palabra": "python",
+        "linea": 1,
+        "archivo": "notas.txt",
+        "fecha": "2026-12-22 11:57:27"
     }
 ]
