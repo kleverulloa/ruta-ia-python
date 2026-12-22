@@ -33,7 +33,23 @@ def guardar_consulta(registro):
     historial.append(registro)
     with open(ARCHIVO_CLIMA, "w", encoding="utf-8") as archivo:
         json.dump(historial, archivo, indent=4, ensure_ascii=False)
+def mostrar_resumen_clima():
+    if not os.path.exists(ARCHIVO_CLIMA):
+        print("Aún no hay consultas de clima guardadas.")
+        return
+    with open(ARCHIVO_CLIMA, "r", encoding="utf-8") as archivo:
+        historial = json.load(archivo)
+    if not historial:
+        print("El historial está vacío.")
+        return
 
+    mas_calida = max(historial, key=lambda x: x["temperatura"])
+    mas_fria = min(historial, key=lambda x: x["temperatura"])
+
+    print("\n--- Resumen de consultas ---")
+    print(f"Total de consultas: {len(historial)}")
+    print(f"Más cálida: {mas_calida['ciudad']} ({mas_calida['temperatura']} °C)")
+    print(f"Más fría: {mas_fria['ciudad']} ({mas_fria['temperatura']} °C)")
 
 print("--- Consultor de Clima Pro (2 APIs + JSON) ---")
 print("(Escribe 'salir' para terminar)")
@@ -41,6 +57,7 @@ print("(Escribe 'salir' para terminar)")
 while True:
     ciudad_input = input("\n¿De qué ciudad quieres ver el clima? ")
     if ciudad_input.lower() == "salir":
+        mostrar_resumen_clima()
         print("¡Hasta pronto!")
         break
 
