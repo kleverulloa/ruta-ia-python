@@ -1,0 +1,24 @@
+{
+  "notas": [
+    {
+      "dia": "Lunes",
+      "tema": "Python y variables",
+      "resumen_corto": "Repaso de Python y variables en Visual Studio Code."
+    },
+    {
+      "dia": "Martes",
+      "tema": "Estructuras de datos y bucles",
+      "resumen_corto": "Listas, bucles for y diccionarios de precios."
+    },
+    {
+      "dia": "Miercoles",
+      "tema": "Algebra lineal",
+      "resumen_corto": "Algebra lineal visual para entender vectores."
+    },
+    {
+      "dia": "Jueves",
+      "tema": "Archivos y funciones",
+      "resumen_corto": "Lectura de archivos y funciones para buscar texto."
+    }
+  ]
+}
